@@ -1,0 +1,32 @@
+:root {
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  color: #10243b;
+  background: linear-gradient(130deg, #f7fafc, #eaf4ff);
+}
+
+body {
+  margin: 0;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.card {
+  background: white;
+  border: 1px solid #d8e6f5;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+h1 {
+  margin-top: 0;
+}
